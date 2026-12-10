@@ -3820,7 +3820,7 @@ wheels = [
 [[package]]
 name = "nomad-combinatorial-thin-film"
 version = "0.1.0"
-source = { git = "https://github.com/Automate-Solar/nomad-combinatorial-thin-film?rev=v0.1#d43106de43b005739a87e5cb68fb7c571a65469f" }
+source = { git = "https://github.com/Automate-Solar/nomad-combinatorial-thin-film?rev=v0.2#7f0bf8634f7df3876aa08cfd238812f9285006c9" }
 dependencies = [
     { name = "fairmat-readers-xrd" },
     { name = "httpx" },
@@ -3832,6 +3832,7 @@ dependencies = [
     { name = "numpy" },
     { name = "pandas", version = "2.3.3", source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }, marker = "python_full_version >= '3.14'" },
     { name = "pandas", version = "3.0.3", source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }, marker = "python_full_version < '3.14'" },
+    { name = "pycalphad" },
     { name = "scikit-learn" },
 ]
 
@@ -3884,7 +3885,7 @@ requires-dist = [
     { name = "jupyter-flex", marker = "extra == 'jupyter'" },
     { name = "jupyterlab", marker = "extra == 'jupyter'" },
     { name = "jupyterlab-widgets", marker = "extra == 'jupyter'" },
-    { name = "nomad-combinatorial-thin-film", marker = "extra == 'plugins'", git = "https://github.com/Automate-Solar/nomad-combinatorial-thin-film?rev=v0.1" },
+    { name = "nomad-combinatorial-thin-film", marker = "extra == 'plugins'", git = "https://github.com/Automate-Solar/nomad-combinatorial-thin-film?rev=v0.2" },
     { name = "nomad-dtu-nanolab-plugin", marker = "extra == 'plugins'", git = "https://github.com/DTU-Nanolab-materials-discovery/nomad-dtu-nanolab-plugin.git?rev=v0.4.18" },
     { name = "nomad-lab", extras = ["dev", "infrastructure"], marker = "extra == 'dev'", specifier = "==1.4.3" },
     { name = "nomad-lab", extras = ["infrastructure"], specifier = "==1.4.3" },
@@ -5444,6 +5445,58 @@ wheels = [
 ]
 
 [[package]]
+name = "pycalphad"
+version = "0.12.0"
+source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
+dependencies = [
+    { name = "matplotlib" },
+    { name = "numpy" },
+    { name = "pint" },
+    { name = "pyparsing" },
+    { name = "pytest" },
+    { name = "pytest-cov" },
+    { name = "runtype" },
+    { name = "scipy", version = "1.17.1", source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "scipy", version = "1.18.0", source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "setuptools-scm" },
+    { name = "symengine" },
+    { name = "tinydb" },
+    { name = "typing-extensions" },
+    { name = "xarray" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/94/7c/672b9a96a93a9baac48c2467e184d735811cedf4af32845fa5d789a860d1/pycalphad-0.12.0.tar.gz", hash = "sha256:0e57c8bdb83e837113f748953e6a7a01c4113d385623e92d23fa1e8186c026b1", size = 5740980, upload-time = "2026-11-10T03:39:57.498Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ef/17/60fec322809f8e64ea42fe0434ce096d842a3baa128456c829cfd8409e96/pycalphad-0.12.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:f1acb52a8436584fac3c887834c44046a2009c9a525e03538d7d4c7e50834c13", size = 2518168, upload-time = "2026-11-10T03:39:00.427Z" },
+    { url = "https://files.pythonhosted.org/packages/36/26/655b6a3899a47db0dc17efcfad8b26781c011b176b63f207f45db0cfa9dd/pycalphad-0.12.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:11d2a22831f3c7bf2a4097d6126c46ed92495e4cdf29f3516d9583085e44fbd0", size = 2497442, upload-time = "2026-11-10T03:39:02.572Z" },
+    { url = "https://files.pythonhosted.org/packages/d6/05/b92a861fdb722fdeda0455880a97d93afe361db29188fc1235c08c472c5d/pycalphad-0.12.0-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0615aa41f5b5849026e62db620f26b6671a49478504ed5a1e716b616cfe72393", size = 6741174, upload-time = "2026-11-10T03:39:04.678Z" },
+    { url = "https://files.pythonhosted.org/packages/27/66/0d78a1c42bb5fdfe28bec56f5ccdb2e20b4ba7b530a3fc92f9b458dcca86/pycalphad-0.12.0-cp311-cp311-win_amd64.whl", hash = "sha256:9afa01e889b9d33bfa676376828fba0ba81f41242492e270d05bb51fc9962ce6", size = 2597881, upload-time = "2026-11-10T03:39:06.843Z" },
+    { url = "https://files.pythonhosted.org/packages/22/9b/bb5c753f3b7be4d6d4355a734fe5614fa840308e869276e79f06ccfe11d0/pycalphad-0.12.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:0b8ea383052de499cdc13276584e041aaf57ac3411991bc714d5264003436e40", size = 2521232, upload-time = "2026-11-10T03:39:08.875Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/47/99daea915b22aa35e56cd829388a77fcce884615d1e4a4145845143b7127/pycalphad-0.12.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:1642c4be6168a99f153b48359b94861fdad25d1f45af5e35da9e49ed3ec4546b", size = 2504014, upload-time = "2026-11-10T03:39:11.33Z" },
+    { url = "https://files.pythonhosted.org/packages/38/e4/4e122f9c560bb81884d36d9a3425b455dface64f2d257da4982821b7f33c/pycalphad-0.12.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:9d3ae1a448b80118acd49f1ba0182769bf20d169c5a45dcac20765662893a0ee", size = 6623976, upload-time = "2026-11-10T03:39:13.433Z" },
+    { url = "https://files.pythonhosted.org/packages/57/a0/5e9a2ad29de2fae8c8b17ccb6d2d16007d2cbbfcddc4d28cb77652f6be26/pycalphad-0.12.0-cp312-cp312-win_amd64.whl", hash = "sha256:108e8548cf6eebbd3b1c2c31f5239d1dc4340c9830cedcbedb4088a08d5af135", size = 2591074, upload-time = "2026-11-10T03:39:15.186Z" },
+    { url = "https://files.pythonhosted.org/packages/b6/99/dc534234e4e8beb04e146c8e73311a753bf7e56f824f631cc93ef366b0f6/pycalphad-0.12.0-cp313-cp313-macosx_10_13_x86_64.whl", hash = "sha256:683f1112dd652497c8dfee4a5ff7b36efaae820785c2c7027242daf37108f47c", size = 2523974, upload-time = "2026-11-10T03:39:17.007Z" },
+    { url = "https://files.pythonhosted.org/packages/59/17/95934afb8b6bfdba17edfb7a3af52625833a0eed82898d5e695bfcd463e0/pycalphad-0.12.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:7421a8abb48eefac06075681d7dce1b19ad8e5fcc9c6a551f2d001fd81006830", size = 2503180, upload-time = "2026-11-10T03:39:18.796Z" },
+    { url = "https://files.pythonhosted.org/packages/2f/8b/a2a8ac9177ccb19ec619ca7565558fd983394ce9e7a269924903bf518116/pycalphad-0.12.0-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:5360d9d3a159b978460372dee7bfcc5b2b3fba8093d4e67bc40417d49ea54db2", size = 6617601, upload-time = "2026-11-10T03:39:20.663Z" },
+    { url = "https://files.pythonhosted.org/packages/56/4d/8678ac4b070e2985d30c214ca6d1d9e9de3718f17e36455ff53e826490fd/pycalphad-0.12.0-cp313-cp313-win_amd64.whl", hash = "sha256:4f2d1d755c76eed1c9d9170021b89671250e7d958d9bf486d7d3abdf5a6a5cbb", size = 2589573, upload-time = "2026-11-10T03:39:22.722Z" },
+    { url = "https://files.pythonhosted.org/packages/5c/88/6745b354ffbe33d3baef8e0ae400122c7964b27b3e5bbb115856165c7776/pycalphad-0.12.0-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:ccfa4f53e571a13f469a034fde639547cdaa1df6e66625fcfabb17d608b2e4ed", size = 2521498, upload-time = "2026-11-10T03:39:25.251Z" },
+    { url = "https://files.pythonhosted.org/packages/3c/1c/b6a2f238fd23815d9b76fa1c4bff264964e80e94bca0e286811a93d295fb/pycalphad-0.12.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:6c071c5090c94ba5263530e853ead790eadc9af48194293953359c6afc2d5a6d", size = 2507579, upload-time = "2026-11-10T03:39:27.122Z" },
+    { url = "https://files.pythonhosted.org/packages/2f/ea/7b18c1ac6618ba6eda2c37692dfed97729f3d03ac64cba9b0d5f5155df4a/pycalphad-0.12.0-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:d2e6c2dfa898cacd198309dbaa8e107b8364389d7999cb2b19c08ab7912ee397", size = 6579392, upload-time = "2026-11-10T03:39:29.632Z" },
+    { url = "https://files.pythonhosted.org/packages/55/45/31ad574114266032f4f874458868aa218186e70c3f91743d1bba732ead2a/pycalphad-0.12.0-cp314-cp314-win_amd64.whl", hash = "sha256:a56be188b1434d58382bfdc17625760054ab98983ec641655d975212c85482c1", size = 2603350, upload-time = "2026-11-10T03:39:31.757Z" },
+    { url = "https://files.pythonhosted.org/packages/69/88/764d3b0a5f716a42eaaa77895a1900d4c2534d71e31b34ca6f90df684d33/pycalphad-0.12.0-cp314-cp314t-macosx_10_15_x86_64.whl", hash = "sha256:78cd3e8111f374a309ffe766f909cff7af0ba414d842c87fee4cb4c976e1e7a0", size = 2551027, upload-time = "2026-11-10T03:39:33.562Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/6f/6c1ed20ffd0909ef75bc91dd0665ce69f1fa85b3385f043609136730e902/pycalphad-0.12.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:e9e25943b019e14c088335079e996dc58a9bf0197105ca7c535deb140f80c01b", size = 2539359, upload-time = "2026-11-10T03:39:35.461Z" },
+    { url = "https://files.pythonhosted.org/packages/fb/92/83d14ca02355e3bd12aa4e979525ff2518ca10a874c35659d8b18bde0e70/pycalphad-0.12.0-cp314-cp314t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:bdf92d7fb5eedb123053710ebd1b86fb0962ece4bf9eec1bfce125a1577edc51", size = 6616797, upload-time = "2026-11-10T03:39:37.891Z" },
+    { url = "https://files.pythonhosted.org/packages/34/63/9352aa911fcf10f0f2c6dbf12f0e9fa7571ca59da4e667c1705955c45b9f/pycalphad-0.12.0-cp314-cp314t-win_amd64.whl", hash = "sha256:2f9ffa3d679a4d3f7bd705eb77e6149ce57ae08a6e94ab6b73ba3405b534972d", size = 2642096, upload-time = "2026-11-10T03:39:39.893Z" },
+    { url = "https://files.pythonhosted.org/packages/90/cf/374258d9806b65fbc29ea7c3a963e0a47a002d4a44cd1ce06f55dd86c2ba/pycalphad-0.12.0-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:aec1c55f34371d73fbfe6c00edf72074544dd34d1a82cd83a23088c2f72db43d", size = 2521591, upload-time = "2026-11-10T03:39:41.752Z" },
+    { url = "https://files.pythonhosted.org/packages/a2/0a/109346fddb907ceab9b772c10812820b394c8db7797498e9a33fe337bcf8/pycalphad-0.12.0-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:445bbd575286363d6ae53e6bb96b79cb27c83c669b2e355b17c01d1e82156956", size = 2506665, upload-time = "2026-11-10T03:39:43.688Z" },
+    { url = "https://files.pythonhosted.org/packages/3c/05/f8b5e29d276ff7aef5b310b2ad670d779be72bb76ed429479bc38628d222/pycalphad-0.12.0-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:5075607a234a0f190db30146a4cb6d46adfebd56d102c9237de7f101572355e7", size = 6593218, upload-time = "2026-11-10T03:39:45.732Z" },
+    { url = "https://files.pythonhosted.org/packages/97/02/6f2484d21b5d9b3a0c8e589f83b084eb0e2055ce4660771f2c18969cc2ae/pycalphad-0.12.0-cp315-cp315-win_amd64.whl", hash = "sha256:e52cdbe04157971c191bd3e7b7dac6875e189ddb899e7103c7ed1b4ea6330a1d", size = 2603146, upload-time = "2026-11-10T03:39:47.822Z" },
+    { url = "https://files.pythonhosted.org/packages/05/ae/dac159c1cfccd7a8d312566d18af6e232147e9686d4e012b1c863e39018b/pycalphad-0.12.0-cp315-cp315t-macosx_10_15_x86_64.whl", hash = "sha256:0de69bb7c04382db09037d2437df9ee772da36aaa972d213898299ffd041d733", size = 2547515, upload-time = "2026-11-10T03:39:49.563Z" },
+    { url = "https://files.pythonhosted.org/packages/ad/b3/74b9b73489a278cd072abbd751bd4dcab769b977b4e1103b21da17057c79/pycalphad-0.12.0-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:debd6b92c4c9125113a6868d5fe94d360a4b9b2e523b6f2c4080830c9918feea", size = 2536261, upload-time = "2026-11-10T03:39:51.481Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/53/ac26b23fe627113ec49413673fc84eb3f014d6d232f8314d5fca138f3d26/pycalphad-0.12.0-cp315-cp315t-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:267b26a4bd3d1e5f85974cb4816b8e772be24e80021dc4b6e797314eb9d47ae3", size = 6635323, upload-time = "2026-11-10T03:39:53.346Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/10/bdab00e54ddf7392897b94bb4d37fa96aa75bc544a8759614ad3fe61b232/pycalphad-0.12.0-cp315-cp315t-win_amd64.whl", hash = "sha256:bc4f026238c25fa447a87e2db2bd2ac70e95010702a12f48b11159da05d0ecb0", size = 2638605, upload-time = "2026-11-10T03:39:55.229Z" },
+]
+
+[[package]]
 name = "pycparser"
 version = "3.0"
 source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
@@ -6429,6 +6482,15 @@ wheels = [
 ]
 
 [[package]]
+name = "runtype"
+version = "0.5.3"
+source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/60/76/d8a0f754c834c3d71a0896b1d40a1938244aab4bb5b4bab0b21d21525694/runtype-0.5.3.tar.gz", hash = "sha256:ccaec05c74f8d213342b9fc25e304560d114bc4d72ec117639cd1e7af9c5db1f", size = 30223, upload-time = "2025-03-03T08:39:00.081Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/80/db/879902580d720925092c86eaab2ceee7493e2fadbb5b718f54289b04d277/runtype-0.5.3-py3-none-any.whl", hash = "sha256:ea8cc6828217ebfda5c159dce969e832efd865a09d6ad1fc993f5bf5e1a627ee", size = 31944, upload-time = "2025-03-03T08:38:58.329Z" },
+]
+
+[[package]]
 name = "s3fs"
 version = "2026.6.0"
 source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
@@ -6661,6 +6723,29 @@ wheels = [
 ]
 
 [[package]]
+name = "setuptools"
+version = "84.2.1"
+source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz", hash = "sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc", size = 1230289, upload-time = "2026-10-20T19:01:37.742Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl", hash = "sha256:ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2", size = 876263, upload-time = "2026-10-20T19:01:35.678Z" },
+]
+
+[[package]]
+name = "setuptools-scm"
+version = "10.3.4"
+source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
+dependencies = [
+    { name = "packaging" },
+    { name = "setuptools" },
+    { name = "vcs-versioning" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/85/d8/fc143f88819ccf10ba2388ba86732ee2de193e578234e25a783f6cc14bf7/setuptools_scm-10.3.4.tar.gz", hash = "sha256:a69f28bfc245608781205e912faae437c2b2165773afa4e7b979d77447a69dd2", size = 78410, upload-time = "2026-09-23T19:21:42.95Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/da/f5/54538a1f17ea753c42b0928dc2e62986d463f8c393340b9a1e602f2d4dd9/setuptools_scm-10.3.4-py3-none-any.whl", hash = "sha256:82f34c3e3084fc2b57d397200637cc13f2338004052d2fee47baa5f0e902464e", size = 33366, upload-time = "2026-09-23T19:21:41.607Z" },
+]
+
+[[package]]
 name = "simplejson"
 version = "4.1.2"
 source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
@@ -6881,6 +6966,26 @@ wheels = [
 ]
 
 [[package]]
+name = "symengine"
+version = "0.15.0"
+source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/76/f2/985d8b2e322e3dbe0a957a8d3f17c663390ac57dcc8cb956fac0968ce6f9/symengine-0.15.0.tar.gz", hash = "sha256:7f1f911c771e771bf0d73873c6bedb4af48148ffc887da2717b58aa846efca97", size = 107389, upload-time = "2026-10-31T04:29:27.657Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/59/6f/90230e26decc7cc8e11cea93ae45430b7a5539c50877ff270fa1b38d017e/symengine-0.15.0-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:452d1ed85b9f3fbe3c2b5c29bce7d2d2f61437b69ed50765db322b5d5afe191f", size = 22779768, upload-time = "2026-10-31T04:27:51.608Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/c3/b5742656285bb6d9203a27098e5a5f9200be140d5dc0c56ce2083e7f8eaa/symengine-0.15.0-cp311-abi3-macosx_11_0_x86_64.whl", hash = "sha256:cd9f38f011610ffe72c7e4fa0b0a8e441e91d46030cd7fbd0ccbfa5c714082e9", size = 25979496, upload-time = "2026-10-31T04:27:54.925Z" },
+    { url = "https://files.pythonhosted.org/packages/95/cd/a96d946de579e5f8c649e8cb4dd016fb0fc732f7bdf6251d794ec5341caa/symengine-0.15.0-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:18eb3b82791e0f4b98789fe2512f0217487036233f62430796acc76bae118218", size = 58499760, upload-time = "2026-10-31T04:27:59.932Z" },
+    { url = "https://files.pythonhosted.org/packages/b8/3c/9aae81a0df8ae99cab0fec88f84c2c106c6bb3cb9265e647a3ae08bcaa0c/symengine-0.15.0-cp311-abi3-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:790fcbbc13a18863c2a7f3107b6b1d5faaddb4058801327fcac42b41cb19ea6d", size = 60747259, upload-time = "2026-10-31T04:28:05.82Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/7c/e74352a9a33a9bc2fb4387a6a09969c3a35735f84e69a7627dedaa80d682/symengine-0.15.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:30639ad83ec20f5d0d2b514b1150729f8d19f4d685dd187a3e6ec8b67fc89120", size = 48882606, upload-time = "2026-10-31T04:28:10.503Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/3b/44906c009f401764e40315e95dc8835ded17904160521921602a9a15aa66/symengine-0.15.0-cp311-abi3-win_amd64.whl", hash = "sha256:80a565ed0638c1bfcdbba42be87851b21a705df8b504bd09694b0afebccdb6cb", size = 19092121, upload-time = "2026-10-31T04:28:14.114Z" },
+    { url = "https://files.pythonhosted.org/packages/67/d8/a73e3e598a6ec6a37365059ba9bfca4bc0bcd17c9d148100bf127c3016bc/symengine-0.15.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:9c331eeeca60ec9fae37057f5c21d2f930884441cdbce315ddb1db32882a6a5d", size = 22872932, upload-time = "2026-10-31T04:28:17.114Z" },
+    { url = "https://files.pythonhosted.org/packages/da/29/64546f10de07a3d50b8ef78e5ed775b4793588e25727bbc895a9762a9ff4/symengine-0.15.0-cp314-cp314t-macosx_11_0_x86_64.whl", hash = "sha256:2ef1accc404173fb0082b26af36d32ca41e037bb10d377afe1de22254aa4610f", size = 26086776, upload-time = "2026-10-31T04:28:21.313Z" },
+    { url = "https://files.pythonhosted.org/packages/2d/8d/430c7192f137299eb11920610802eb31c2d9823b7c7f3a001e90814fa5d5/symengine-0.15.0-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:38bcfc2da15c89d757ada06b65a9a40037adb453040f8ba29150ae6b386d45d1", size = 58545759, upload-time = "2026-10-31T04:28:25.929Z" },
+    { url = "https://files.pythonhosted.org/packages/76/21/29ccd0040b5e231ef3e664db1dfbfe9447e496d702537daea812b42b799d/symengine-0.15.0-cp314-cp314t-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:b496b2a2100dc0f7c97e2b8c62e9842d986b830f553526c86959ced38facc5f4", size = 60813888, upload-time = "2026-10-31T04:28:30.733Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/70/ceb37052e8e8ebbe23f1c8022e06a47e52c053468ae1be4375044a9da113/symengine-0.15.0-cp314-cp314t-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:2de64071c5ba42a7e2c20ff9d860e4f37628efad52acad2017b36b69c5d66b3b", size = 48991489, upload-time = "2026-10-31T04:28:35.175Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/5d/f1495a8afa09a1eaff9e16bb29901414f618b66a90d9b7a8e92eee742b72/symengine-0.15.0-cp314-cp314t-win_amd64.whl", hash = "sha256:4c1a4d73b7b95d96a479ed7434aa93608b1ca549689ea0796d7458f27b0f6c1f", size = 19244869, upload-time = "2026-10-31T04:28:38.382Z" },
+]
+
+[[package]]
 name = "symfc"
 version = "1.7.3"
 source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
@@ -7020,6 +7125,15 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/a3/ae/2ca4913e5c0f09781d75482874c3a95db9105462a92ddd303c7d285d3df2/tinycss2-1.5.1.tar.gz", hash = "sha256:d339d2b616ba90ccce58da8495a78f46e55d4d25f9fd71dfd526f07e7d53f957", size = 88195, upload-time = "2025-11-23T10:29:10.082Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/60/45/c7b5c3168458db837e8ceab06dc77824e18202679d0463f0e8f002143a97/tinycss2-1.5.1-py3-none-any.whl", hash = "sha256:3415ba0f5839c062696996998176c4a3751d18b7edaaeeb658c9ce21ec150661", size = 28404, upload-time = "2025-11-23T10:29:08.676Z" },
+]
+
+[[package]]
+name = "tinydb"
+version = "4.9.0"
+source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/01/e9/d30dd8b1b88a75ec3e464eb81feee514ccf97f50bd306d198959e6733210/tinydb-4.9.0.tar.gz", hash = "sha256:6928b1fa785186bda7952a0ba05aaeedc883ede565ca9c7d608de44e5e75de70", size = 31987, upload-time = "2026-08-06T15:03:44.78Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/54/ef/321cb77b49bc26f36ed1c85d55cd8e80f8f81e5e183b769abf67386c257a/tinydb-4.9.0-py3-none-any.whl", hash = "sha256:111f1f680978a1b7c534d698dd1d76739ff31c74c27fd26a111140b51d8b35d6", size = 25731, upload-time = "2026-08-06T15:03:43.582Z" },
 ]
 
 [[package]]
@@ -7291,6 +7405,18 @@ source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages
 sdist = { url = "https://files.pythonhosted.org/packages/53/66/a435d9ae49850b2f071f7ebd8119dd4e84872b01630d6736761e6e7fd847/validators-0.35.0.tar.gz", hash = "sha256:992d6c48a4e77c81f1b4daba10d16c3a9bb0dbb79b3a19ea847ff0928e70497a", size = 73399, upload-time = "2025-05-01T05:42:06.7Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/fa/6e/3e955517e22cbdd565f2f8b2e73d52528b14b8bcfdb04f62466b071de847/validators-0.35.0-py3-none-any.whl", hash = "sha256:e8c947097eae7892cb3d26868d637f79f47b4a0554bc6b80065dfe5aac3705dd", size = 44712, upload-time = "2025-05-01T05:42:04.203Z" },
+]
+
+[[package]]
+name = "vcs-versioning"
+version = "2.6.0"
+source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
+dependencies = [
+    { name = "packaging" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ad/e7/2a691db7d076b75d099fdba1a14cd966931f2aeb591e77f6d22f15097326/vcs_versioning-2.6.0.tar.gz", hash = "sha256:22e9159288e2d8bca2fa6f6c31c34c9c66aec157f60e9e526f5d160d2516d60f", size = 166800, upload-time = "2026-10-06T22:21:55.024Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/73/1d/ad4064bf12f4503bf61e65d74c93c523672776d25ee0a06aaf42ae09ef3f/vcs_versioning-2.6.0-py3-none-any.whl", hash = "sha256:f8bebd1302ebc12e67ceb30fc7dd698ec969414b6fa43b30c3f14ac9b1e72c41", size = 123154, upload-time = "2026-10-06T22:21:53.267Z" },
 ]
 
 [[package]]
