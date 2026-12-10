@@ -1,11 +1,10 @@
 import os
 import time
-
 from typing import TYPE_CHECKING
 
 import pytest
+from conftest import get_request, make_request_with_retry, post_request
 from nomad.config import config
-from conftest import make_request_with_retry, get_request, post_request
 
 if TYPE_CHECKING:
     from nomad.config.models.plugins import ExampleUploadEntryPoint

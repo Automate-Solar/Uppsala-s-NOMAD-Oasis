@@ -4,7 +4,6 @@ import pytest
 from nomad.client import api
 from nomad.config import config
 
-
 if TYPE_CHECKING:
     from nomad.client import Auth
 
